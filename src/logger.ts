@@ -3,4 +3,10 @@ import { env } from "./env.js";
 
 export const logger = pino({
   level: env.LOG_LEVEL,
+  transport: {
+    target: 'pino-pretty',
+    options: {
+      destination: 2
+    }
+  }
 });

@@ -125,7 +125,7 @@ export class KalshiClient {
           undefined, // minCloseTs
           undefined, // minSettledTs
           undefined, // maxSettledTs
-          params?.status,
+          params?.status as any,
         ),
       RETRY_OPTIONS,
     );
@@ -208,7 +208,7 @@ export class KalshiClient {
           params?.cursor,
           params?.withNestedMarkets,
           undefined, // withMilestones
-          params?.status,
+          params?.status as any,
           params?.seriesTicker,
           undefined, // minCloseTs
         ),
@@ -382,7 +382,7 @@ export class KalshiClient {
           params?.eventTicker,
           params?.minTs,
           params?.maxTs,
-          params?.status,
+          params?.status as any,
           params?.limit,
           params?.cursor,
         ),
@@ -474,7 +474,7 @@ export class KalshiClient {
           ticker: params.ticker,
           action: params.action,
           side: params.side,
-          type: params.type,
+          
           count: params.count,
           yes_price: params.yes_price,
           no_price: params.no_price,
